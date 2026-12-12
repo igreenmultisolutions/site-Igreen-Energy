@@ -1,533 +1,545 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>iGreen Energy — Ecossistema de Energia Sustentável e Multisserviços</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #090c0f;
-      color: #f3f4f6;
-      margin: 0;
-      padding: 20px;
-      line-height: 1.65;
-    }
-    .container {
-      max-width: 1080px;
-      margin: 0 auto;
-    }
-    .bloco {
-      background-color: #12171d;
-      border: 1px solid #222b35;
-      border-radius: 14px;
-      padding: 28px;
-      margin-bottom: 24px;
-    }
-    .hero {
-      background: linear-gradient(145deg, #12181f 0%, #0d1f15 100%);
-      border: 1px solid #1f3b2c;
-    }
-    .badge {
-      display: inline-block;
-      background-color: rgba(34, 197, 94, 0.14);
-      color: #4ade80;
-      border: 1px solid rgba(74, 222, 128, 0.35);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: bold;
-      margin-bottom: 14px;
-    }
-    h1, h2, h3 {
-      margin-top: 0;
-      color: #4ade80;
-    }
-    h1 {
-      font-size: 32px;
-      line-height: 1.25;
-      margin-bottom: 14px;
-      color: #ffffff;
-    }
-    h1 span {
-      color: #4ade80;
-    }
-    h2 {
-      font-size: 24px;
-      margin-bottom: 12px;
-    }
-    p {
-      color: #d1d5db;
-    }
-    .destaque-numeros {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 14px;
-      margin-top: 22px;
-    }
-    .stat-box {
-      background-color: rgba(11, 14, 17, 0.75);
-      border: 1px solid #24332b;
-      border-radius: 10px;
-      padding: 16px;
-    }
-    .stat-box strong {
-      display: block;
-      font-size: 20px;
-      color: #4ade80;
-      margin-bottom: 4px;
-    }
-    .stat-box span {
-      font-size: 13px;
-      color: #9ca3af;
-    }
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 18px;
-    }
-    .grid-solucoes {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background-color: #182028;
-      border: 1px solid #283340;
-      border-radius: 12px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .tag-solucao {
-      font-size: 12px;
-      color: #86efac;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      margin-bottom: 6px;
-      font-weight: bold;
-    }
-    .video-container {
-      margin-top: 14px;
-      background-color: #0b0e11;
-      border: 1px solid #2b3642;
-      border-radius: 8px;
-      overflow: hidden;
-    }
-    .video-legenda {
-      font-size: 12px;
-      color: #9ca3af;
-      padding: 6px 10px;
-      background-color: #0f1419;
-      border-top: 1px solid #1f2933;
-      text-align: center;
-    }
-    .simulador-box {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-      margin-top: 12px;
-    }
-    input[type="number"] {
-      background-color: #0b0e11;
-      color: #ffffff;
-      border: 1px solid #374151;
-      border-radius: 8px;
-      padding: 12px 14px;
-      font-size: 16px;
-      width: 230px;
-    }
-    button, .btn-whats, .btn-insta {
-      font-weight: bold;
-      border-radius: 8px;
-      padding: 13px 22px;
-      font-size: 15px;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-block;
-      text-align: center;
-    }
-    button, .btn-whats {
-      background-color: #22c55e;
-      color: #061109;
-      border: none;
-    }
-    button:hover, .btn-whats:hover {
-      background-color: #4ade80;
-    }
-    .btn-insta {
-      background-color: transparent;
-      color: #86efac;
-      border: 1px solid #22c55e;
-    }
-    .btn-insta:hover {
-      background-color: rgba(34, 197, 94, 0.14);
-    }
-    .canais-acoes {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin-top: 14px;
-    }
-    .resultado {
-      margin-top: 14px;
-      padding: 14px;
-      border-radius: 8px;
-      background-color: #0f2417;
-      border: 1px solid #22c55e;
-      color: #dcfce7;
-      font-weight: bold;
-    }
-    .cta-final {
-      background: linear-gradient(145deg, #131c17 0%, #12171d 100%);
-      border: 1px solid #244532;
-      text-align: center;
-    }
-    a {
-      color: #4ade80;
-    }
-    footer {
-      text-align: center;
-      color: #9ca3af;
-      font-size: 14px;
-      padding: 18px 0 36px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Reginaldo Barbiero, consultor iGreen Energy em Paulínia/SP. iGreen Aqua, energia, telecom, seguros e mobilidade elétrica. Atendimento direto no WhatsApp.">
+<meta name="theme-color" content="#050807">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5C50 5 15 45 15 65a35 35 0 0 0 70 0C85 45 50 5 50 5z' fill='%2322c8ff'/%3E%3C/svg%3E">
+<title>iGreen MultiSolutions — Reginaldo Barbiero | Paulínia/SP</title>
+<style>
+  :root{
+    --bg:#050807; --bg2:#0a120d; --card:#0e1a12; --card2:#122218;
+    --green:#1dff7a; --green-d:#00c853; --green-soft:rgba(29,255,122,.12);
+    --blue:#22c8ff; --blue-d:#0077ff;
+    --text:#f2fff6; --muted:#b9d6c2; --line:rgba(29,255,122,.22);
+    --radius:20px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:radial-gradient(900px 500px at 85% -5%,rgba(29,255,122,.16),transparent 60%),
+               radial-gradient(700px 420px at -10% 30%,rgba(34,200,255,.10),transparent 60%),
+               var(--bg);
+    color:var(--text);line-height:1.55;
+    padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 92px);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+  /* ---------- topo ---------- */
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 4px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px}
+  .brand .g{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,var(--green),var(--green-d));
+    display:grid;place-items:center;color:#04140a;font-size:21px;font-weight:900;box-shadow:0 0 22px rgba(29,255,122,.45)}
+  .brand small{display:block;font-weight:600;color:var(--muted);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+  .topbar .city{color:var(--muted);font-size:.85rem;text-align:right}
+  /* ---------- hero ---------- */
+  .hero{padding:34px 0 8px;animation:rise .7s ease both}
+  .hero .ola{color:var(--green);font-weight:700;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase}
+  .hero h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.08;margin:8px 0 12px;font-weight:900}
+  .hero h1 .hl{color:var(--green)}
+  .hero p.lead{color:var(--muted);font-size:clamp(1rem,3.6vw,1.15rem);max-width:640px}
+  .hero p.lead strong{color:var(--text)}
+  .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 14px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;
+    padding:14px 22px;border-radius:999px;font-weight:800;font-size:1rem;text-align:center;
+    transition:transform .15s ease,box-shadow .15s ease}
+  .btn:active{transform:scale(.98)}
+  .btn-wa{background:linear-gradient(145deg,var(--green),var(--green-d));color:#04140a;box-shadow:0 8px 28px rgba(29,255,122,.35)}
+  .btn-ghost{border:2px solid var(--line);color:var(--text);background:rgba(255,255,255,.03)}
+  .btn-blue{background:linear-gradient(145deg,var(--blue),var(--blue-d));color:#fff;box-shadow:0 8px 28px rgba(34,200,255,.4)}
+  .btn svg{width:21px;height:21px;flex:none}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .chip{border:1px solid var(--line);background:var(--green-soft);color:var(--muted);
+    padding:7px 13px;border-radius:999px;font-size:.83rem;font-weight:600}
+  /* ---------- seções ---------- */
+  section{padding:38px 0 4px}
+  h2{font-size:clamp(1.45rem,5vw,2rem);font-weight:900;line-height:1.15;margin-bottom:8px}
+  h2 .hl{color:var(--green)}
+  .sub{color:var(--muted);max-width:640px;margin-bottom:20px}
+  /* ---------- Aqua destaque ---------- */
+  .aqua{position:relative;overflow:hidden;border-radius:26px;padding:28px 22px;
+    background:linear-gradient(150deg,#06283d 0%,#0a1a2e 55%,#0e1a12 100%);
+    border:1px solid rgba(34,200,255,.45);box-shadow:0 18px 50px rgba(0,119,255,.22)}
+  .aqua::after{content:"";position:absolute;inset:auto -70px -120px auto;width:300px;height:300px;border-radius:50%;
+    background:radial-gradient(circle,rgba(34,200,255,.35),transparent 70%)}
+  .aqua-grid{position:relative;z-index:1;display:grid;gap:22px}
+  .aqua .tag{display:inline-block;background:rgba(34,200,255,.18);border:1px solid rgba(34,200,255,.5);
+    color:#bdeaff;font-weight:800;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;
+    padding:6px 12px;border-radius:999px;margin-bottom:12px}
+  .aqua h2{font-size:clamp(1.7rem,6vw,2.5rem)}
+  .aqua h2 .hl{color:var(--blue)}
+  .aqua p{color:#d6ecf7;max-width:560px}
+  .aqua ul{list-style:none;margin:18px 0;display:grid;gap:10px}
+  .aqua li{display:flex;gap:11px;align-items:flex-start;color:#e8f6ff;font-weight:600}
+  .aqua li .n{flex:none;width:26px;height:26px;border-radius:50%;background:linear-gradient(145deg,var(--blue),var(--blue-d));
+    color:#fff;font-weight:900;font-size:.85rem;display:grid;place-items:center;margin-top:1px}
+  .aqua li small{display:block;color:#a9cfe2;font-weight:500}
+  .aqua .note{font-size:.86rem;color:#9fc6da;margin-top:14px;max-width:560px}
+  .drop-wrap{display:grid;place-items:center;padding:6px 0}
+  .drop{width:min(190px,52vw);filter:drop-shadow(0 18px 34px rgba(34,200,255,.5));animation:float 3.6s ease-in-out infinite}
+  /* ---------- cards conexões ---------- */
+  .grid{display:grid;grid-template-columns:1fr;gap:14px}
+  .card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);
+    border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:8px}
+  .card .ico{width:46px;height:46px;border-radius:14px;background:var(--green-soft);
+    border:1px solid var(--line);display:grid;place-items:center}
+  .card .ico svg{width:25px;height:25px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .card.blue .ico{background:rgba(34,200,255,.12);border-color:rgba(34,200,255,.4)}
+  .card.blue .ico svg{stroke:var(--blue)}
+  .card h3{font-size:1.12rem;font-weight:850}
+  .card p{color:var(--muted);font-size:.94rem;flex:1}
+  .card .go{display:inline-flex;align-items:center;gap:7px;font-weight:800;color:var(--green);
+    min-height:44px;padding:8px 2px;align-self:flex-start}
+  .card.blue .go{color:var(--blue)}
+  .card .go .arr{transition:transform .15s ease}
+  .card .go:active .arr{transform:translateX(4px)}
+  /* ---------- vídeos / links ---------- */
+  .links{display:grid;gap:12px}
+  .link-btn{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);
+    border-radius:16px;padding:16px 18px;min-height:64px;font-weight:750}
+  .link-btn .play{flex:none;width:42px;height:42px;border-radius:50%;background:var(--green-soft);
+    border:1px solid var(--line);display:grid;place-items:center;color:var(--green);font-size:1rem}
+  .link-btn small{display:block;color:var(--muted);font-weight:550;font-size:.85rem}
+  .link-btn .ext{margin-left:auto;color:var(--muted);flex:none}
+  /* ---------- equipe ---------- */
+  .equipe{border-radius:26px;padding:28px 22px;border:1px solid var(--line);
+    background:linear-gradient(150deg,rgba(29,255,122,.14),rgba(29,255,122,.03) 60%),var(--bg2)}
+  .equipe ul{list-style:none;display:grid;gap:10px;margin:16px 0 22px}
+  .equipe li{display:flex;gap:10px;color:var(--muted);font-weight:600}
+  .equipe li::before{content:"✓";color:var(--green);font-weight:900}
+  /* ---------- passos ---------- */
+  .steps{display:grid;gap:14px}
+  .step{display:flex;gap:15px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .step .n{flex:none;width:40px;height:40px;border-radius:50%;background:linear-gradient(145deg,var(--green),var(--green-d));
+    color:#04140a;font-weight:900;display:grid;place-items:center;font-size:1.05rem}
+  .step h3{font-size:1.02rem;margin-bottom:3px}
+  .step p{color:var(--muted);font-size:.93rem}
+  /* ---------- social / rodapé ---------- */
+  .social{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+  footer{padding:40px 0 10px;color:var(--muted);font-size:.86rem}
+  footer .fine{border-top:1px solid var(--line);padding-top:18px;display:grid;gap:8px}
+  /* ---------- WhatsApp flutuante ---------- */
+  .wa-float{position:fixed;right:16px;z-index:50;
+    bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 16px);
+    display:inline-flex;align-items:center;gap:9px;min-height:58px;padding:14px 20px;border-radius:999px;
+    background:linear-gradient(145deg,#25d366,#128c4b);color:#fff;font-weight:850;
+    box-shadow:0 12px 32px rgba(18,140,75,.55);animation:pulse 2.6s ease-in-out infinite}
+  .wa-float svg{width:25px;height:25px;flex:none}
+  /* ---------- cena animada: moinhos, sol e painel (SVG/CSS leve) ---------- */
+  .scene{margin-top:26px;border-radius:26px;overflow:hidden;border:1px solid var(--line);
+    box-shadow:0 18px 50px rgba(0,200,83,.16);line-height:0;background:#07140d}
+  .scene svg{width:100%;height:auto;display:block}
+  .blades{transform-box:fill-box;transform-origin:center;animation:spin 7s linear infinite}
+  .blades.slow{animation-duration:11s}
+  .blades.fast{animation-duration:5.5s}
+  .sun-rays{transform-box:fill-box;transform-origin:center;animation:spin 46s linear infinite}
+  .sun-core{transform-box:fill-box;transform-origin:center;animation:sunPulse 4s ease-in-out infinite}
+  .cloud{animation:drift 26s ease-in-out infinite alternate}
+  .cloud.c2{animation-duration:34s;animation-delay:-12s}
+  .energy-line{stroke-dasharray:2 14;stroke-linecap:round;animation:flow 1.6s linear infinite}
+  .panel-shine{animation:shineSweep 4.5s ease-in-out infinite}
+  .spark{transform-box:fill-box;transform-origin:center;animation:sparkPulse 2.8s ease-in-out infinite}
+  .spark.s2{animation-delay:-.9s}.spark.s3{animation-delay:-1.8s}
+  /* ---------- carro elétrico + eletroposto (card Mob) ---------- */
+  .mob-scene{border-radius:14px;overflow:hidden;border:1px solid var(--line);
+    background:linear-gradient(180deg,#08170f,#0a1f13);line-height:0;margin-top:2px}
+  .mob-scene svg{width:100%;height:auto;display:block}
+  .car-move{animation:carDrive 8s ease-in-out infinite}
+  .wheel{transform-box:fill-box;transform-origin:center;animation:wheelTurn 8s ease-in-out infinite}
+  .road-dash{stroke-dasharray:16 14;animation:roadMove .7s linear infinite}
+  .charge-bolt{transform-box:fill-box;transform-origin:center;animation:chargePulse 8s ease-in-out infinite}
+  .charge-ring{transform-box:fill-box;transform-origin:center;animation:ringPulse 8s ease-in-out infinite}
+  /* brilho varrendo o ícone do painel solar */
+  .card .ico{position:relative;overflow:hidden}
+  .card .ico.shine::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-70%;width:45%;
+    background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);
+    transform:skewX(-18deg);animation:icoShine 3.8s ease-in-out infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes sunPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+  @keyframes drift{from{transform:translateX(-26px)}to{transform:translateX(46px)}}
+  @keyframes flow{to{stroke-dashoffset:-32}}
+  @keyframes shineSweep{0%,55%{transform:translateX(-190px);opacity:0}
+    70%{opacity:.85}100%{transform:translateX(230px);opacity:0}}
+  @keyframes sparkPulse{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:1;transform:scale(1.15)}}
+  @keyframes carDrive{0%,8%{transform:translateX(0)}42%,78%{transform:translateX(112px)}
+    96%,100%{transform:translateX(0)}}
+  @keyframes roadMove{to{stroke-dashoffset:-30}}
+  @keyframes wheelTurn{0%,8%{transform:rotate(0)}42%,78%{transform:rotate(900deg)}96%,100%{transform:rotate(0)}}
+  @keyframes chargePulse{0%,44%{opacity:.25;transform:scale(.85)}
+    52%,72%{opacity:1;transform:scale(1.18)}80%,100%{opacity:.25;transform:scale(.85)}}
+  @keyframes ringPulse{0%,46%{opacity:0;transform:scale(.6)}
+    58%{opacity:.7}76%,100%{opacity:0;transform:scale(1.5)}}
+  @keyframes icoShine{0%,55%{left:-70%}90%,100%{left:135%}}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  @keyframes pulse{0%,100%{box-shadow:0 12px 32px rgba(18,140,75,.55)}50%{box-shadow:0 12px 42px rgba(37,211,102,.85)}}
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+  @media (min-width:640px){
+    .grid{grid-template-columns:1fr 1fr}
+    .links{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    .step{flex-direction:column}
+  }
+  @media (min-width:900px){
+    .grid{grid-template-columns:repeat(4,1fr)}
+    .aqua-grid{grid-template-columns:1.5fr 1fr;align-items:center}
+    .aqua{padding:38px 36px}
+    .equipe{padding:38px 36px}
+  }
+</style>
 </head>
 <body>
-  <div class="container">
+<div class="wrap">
 
-    <!-- 1. ABERTURA INSTITUCIONAL DE ALTO IMPACTO -->
-    <header class="bloco hero">
-      <span class="badge">Sustentabilidade • Tecnologia • Ecossistema de Multisserviços</span>
-      <h1><span>iGreen Energy:</span> A Potência que Transforma Energia e Serviços no Brasil</h1>
-      <p>
-        Com sede em <strong>Belo Horizonte (MG)</strong> e atuação em <strong>todo o Brasil</strong>, a <strong>iGreen Energy</strong> nasceu para democratizar o acesso à energia limpa e reunir soluções essenciais em um ecossistema inteligente, acessível e sustentável.
-      </p>
-      <p>
-        Operando em conformidade com o marco legal da geração distribuída (<strong>Lei 14.300</strong>), a iGreen conecta consumidores a fontes renováveis e a um portfólio de serviços que reduzem custos recorrentes e aceleram a transição energética.
-      </p>
+  <header class="topbar">
+    <div class="brand"><span class="g" aria-hidden="true">G</span>
+      <span>iGreen<small>MultiSolutions</small></span>
+    </div>
+    <div class="city">Paulínia/SP<br>e atendimento online</div>
+  </header>
 
-      <div class="destaque-numeros">
-        <div class="stat-box">
-          <strong>Sede em BH (MG)</strong>
-          <span>Estrutura corporativa sólida com atuação em todo o Brasil</span>
-        </div>
-        <div class="stat-box">
-          <strong>Lei 14.300</strong>
-          <span>Segurança jurídica e regulamentação oficial do setor elétrico brasileiro</span>
-        </div>
-        <div class="stat-box">
-          <strong>6 Soluções Integradas</strong>
-          <span>Energia, sistemas solares, mobilidade elétrica, telecom e seguros de auto e moto</span>
-        </div>
-        <div class="stat-box">
-          <strong>Alianças Estratégicas</strong>
-          <span>Operação respaldada por gigantes do setor energético nacional</span>
-        </div>
-      </div>
-    </header>
+  <!-- ===== TOPO / APRESENTAÇÃO ===== -->
+  <div class="hero">
+    <p class="ola">Olá, eu sou o Regis 👋</p>
+    <h1>Reginaldo Barbiero,<br>seu consultor <span class="hl">iGreen Energy</span></h1>
+    <p class="lead">Ajudo famílias e empresas a <strong>reduzir custos</strong> com energia, água, telefonia, seguros e mobilidade elétrica — com <strong>atendimento direto comigo</strong>, sem robô e sem compromisso. Me chama no WhatsApp que eu analiso o seu caso.</p>
+    <div class="ctas">
+      <a class="btn btn-wa" target="_blank" rel="noopener"
+         href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Quero%20economizar.%20Pode%20analisar%20minha%20conta%20e%20me%20mostrar%20as%20op%C3%A7%C3%B5es%20da%20iGreen%3F">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>
+        Quero economizar</a>
+      <a class="btn btn-ghost" target="_blank" rel="noopener"
+         href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Quero%20saber%20como%20fazer%20parte%20da%20sua%20equipe%20de%20licenciados%20iGreen.">
+        Quero ser licenciado</a>
+    </div>
+    <div class="chips">
+      <span class="chip">✓ Análise sem compromisso</span>
+      <span class="chip">✓ Atendimento pessoal</span>
+      <span class="chip">✓ Para casa e empresa</span>
+    </div>
 
-    <!-- 2. AUTORIDADE E SOLIDEZ: COMERC E GRUPO VIBRA -->
-    <section class="bloco">
-      <h2>Solidez de Gigantes: Parceria com Comerc Energia e Grupo Vibra</h2>
-      <p>
-        Economizar na conta de luz exige confiar em quem realmente sustenta a operação por trás da energia entregue. A atuação da <strong>iGreen Energy</strong> conta com a força e a infraestrutura de dois dos maiores nomes do setor energético brasileiro:
-      </p>
-      <div class="grid-2" style="margin-top: 16px;">
-        <article class="card">
-          <div>
-            <div class="tag-solucao">Liderança em Energia Renovável</div>
-            <h3>Comerc Energia</h3>
-            <p>
-              Uma das maiores comercializadoras e gestoras de energia do Brasil, referência nacional em geração renovável (solar e eólica), eficiência energética e geração distribuída. A Comerc responde por uma fatia expressiva da gestão e comercialização de energia limpa no país, garantindo lastro, tecnologia e entrega contínua para milhares de unidades consumidoras.
-            </p>
-          </div>
-        </article>
+    <!-- Cena animada leve: moinhos eólicos girando, sol e painel solar -->
+    <figure class="scene" role="img" aria-label="Ilustração animada de moinhos eólicos girando, sol e painel solar">
+      <svg viewBox="0 0 800 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#06281a"/><stop offset=".65" stop-color="#0a3a22"/><stop offset="1" stop-color="#0d4a2a"/>
+          </linearGradient>
+          <radialGradient id="sunG" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#fff7ae"/><stop offset=".7" stop-color="#ffd93b"/><stop offset="1" stop-color="#ffb300"/>
+          </radialGradient>
+          <linearGradient id="panelG" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#123a63"/><stop offset="1" stop-color="#0a5c8f"/>
+          </linearGradient>
+          <clipPath id="panelClip"><polygon points="560,232 700,200 742,238 596,262"/></clipPath>
+        </defs>
 
-        <article class="card">
-          <div>
-            <div class="tag-solucao">Gigante Nacional de Energia e Mobilidade</div>
-            <h3>Grupo Vibra (Vibra Energia)</h3>
-            <p>
-              Controlador da Comerc e uma das maiores companhias de energia e mobilidade do Brasil (antiga BR Distribuidora), presente em milhares de postos, indústrias e grandes clientes corporativos em todo o país. A presença do Grupo Vibra traz governança de capital aberto, solidez financeira bilionária e visão de longo prazo para a transição energética.
-            </p>
-          </div>
-        </article>
-      </div>
-    </section>
+        <rect width="800" height="270" fill="url(#sky)"/>
 
-    <!-- 3. VÍDEO INSTITUCIONAL PRINCIPAL -->
-    <section class="bloco">
-      <h2>Conheça a Estrutura iGreen Energy</h2>
-      <p>Assista à apresentação institucional e entenda como o ecossistema iGreen conecta economia, sustentabilidade e inovação:</p>
-      
-      <div class="grid-2">
-        <!-- Vídeo Institucional 1 -->
-        <div class="video-container">
-          <!-- Troque VIDEO_INSTITUCIONAL pelo código do vídeo principal no YouTube -->
-          <iframe width="560" height="315" src="https://www.youtube.com/embed/LM-sewcu6Hk?si=SkPdUlecBZPLjK3r" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          <div class="video-legenda">Apresentação Institucional iGreen Energy</div>
-        </div>
+        <!-- sol com raios girando devagar -->
+        <g transform="translate(688,66)">
+          <g class="sun-rays" stroke="#ffd93b" stroke-width="5" stroke-linecap="round" opacity=".75">
+            <path d="M0-52v-16M0 52v16M-52 0h-16M52 0h16M-37-37l-11-11M37 37l11 11M37-37l11-11M-37 37l-11 11"/>
+          </g>
+          <circle class="sun-core" r="34" fill="url(#sunG)"/>
+        </g>
 
-        <!-- Vídeo Institucional 2 -->
-        <div class="video-container">
-          <!-- Troque VIDEO_INSTITUCIONAL_2 pelo código do segundo vídeo no YouTube -->
-          <iframe width="560" height="315" src="https://www.youtube.com/embed/tBa0PaHfW7Y?si=y1g42InfHuDBPzjG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          <div class="video-legenda">Retrospectiva vale a pena sempre voltar as origens.Deus sempre esteve conosco o tempo todo!!!</div>
-        </div>
-      </div>
-    </section>
+        <!-- nuvens à deriva -->
+        <g class="cloud" fill="rgba(255,255,255,.16)">
+          <ellipse cx="180" cy="46" rx="52" ry="15"/><ellipse cx="214" cy="38" rx="36" ry="13"/>
+        </g>
+        <g class="cloud c2" fill="rgba(255,255,255,.11)">
+          <ellipse cx="470" cy="34" rx="44" ry="12"/><ellipse cx="498" cy="27" rx="30" ry="10"/>
+        </g>
 
-    <!-- 4. TODAS AS SOLUÇÕES COM ESPAÇO PARA VÍDEO EM CADA CAIXA -->
-    <section class="bloco">
-      <h2>Ecossistema Completo de Multisserviços iGreen</h2>
-      <p>Cada solução possui regras próprias e finalidades específicas. Assista ao vídeo explicativo de cada frente:</p>
+        <!-- colinas -->
+        <path d="M0 210 Q170 168 360 200 T800 196 V270 H0 Z" fill="#0c3d22"/>
+        <path d="M0 238 Q220 206 450 232 T800 230 V270 H0 Z" fill="#082b17"/>
 
-      <div class="grid-solucoes" style="margin-top: 18px;">
-        <!-- Solução 1: Conexão Green -->
-        <article class="card">
-          <div>
-            <div class="tag-solucao">Energia por Assinatura • Sujeito a Elegibilidade</div>
-            <h3>Conexão Green</h3>
-            <p>
-              Redução mensal na conta de energia elétrica sem necessidade de obras no telhado ou investimento inicial em equipamentos, com abatimento via compensação de energia conforme as regras vigentes. A adesão passa por análise prévia do consultor para verificar a elegibilidade da conta e os critérios operacionais aplicáveis.
-            </p>
-          </div>
-          <div>
-            <!-- Vídeo 1 -->
-            <div class="video-container"style=max-width:285.33px;height:358.19 auto;"\>
-              <!-- Troque VIDEO_CONEXAO_GREEN pelo código do vídeo no YouTube -->
-              <iframe width="285.33" height="358.19" src="https://www.youtube.com/embed/Kvp5Lxpmvzs?si=UtZzbyNkV8H39uxR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-              <div class="video-legenda">Vídeo explicativo 1: Conexão Green</div>
-            </div>
+        <!-- moinho 1 (maior) -->
+        <g transform="translate(150,118)">
+          <path d="M-5 108 L-2 6 H2 L5 108 Z" fill="#d9f5e3"/>
+          <g class="blades" fill="#f2fff6">
+            <path d="M0 0 L7-74 Q0-82 -7-74 Z"/>
+            <path d="M0 0 L7-74 Q0-82 -7-74 Z" transform="rotate(120)"/>
+            <path d="M0 0 L7-74 Q0-82 -7-74 Z" transform="rotate(240)"/>
+          </g>
+          <circle r="8" fill="#1dff7a"/>
+        </g>
+        <!-- moinho 2 -->
+        <g transform="translate(320,140) scale(.72)">
+          <path d="M-5 118 L-2 6 H2 L5 118 Z" fill="#c4ecd2"/>
+          <g class="blades slow" fill="#e6fff0">
+            <path d="M0 0 L7-74 Q0-82 -7-74 Z"/>
+            <path d="M0 0 L7-74 Q0-82 -7-74 Z" transform="rotate(120)"/>
+            <path d="M0 0 L7-74 Q0-82 -7-74 Z" transform="rotate(240)"/>
+          </g>
+          <circle r="8" fill="#1dff7a"/>
+        </g>
+        <!-- moinho 3 -->
+        <g transform="translate(462,152) scale(.52)">
+          <path d="M-5 128 L-2 6 H2 L5 128 Z" fill="#a9dcbc"/>
+          <g class="blades fast" fill="#d9f5e3">
+            <path d="M0 0 L7-74 Q0-82 -7-74 Z"/>
+            <path d="M0 0 L7-74 Q0-82 -7-74 Z" transform="rotate(120)"/>
+            <path d="M0 0 L7-74 Q0-82 -7-74 Z" transform="rotate(240)"/>
+          </g>
+          <circle r="8" fill="#1dff7a"/>
+        </g>
 
-            <!-- Solução 2: Conexão Placas -->
-        <article class="card">
-          <div>
-            <div class="tag-solucao">Sistema Fotovoltaico Próprio</div>
-            <h3>Conexão Placas</h3>
-            <p>
-              Instalação de sistema solar fotovoltaico próprio para quem deseja gerar energia no próprio imóvel, sem as exigências de elegibilidade de fatura ou análise de crédito de assinatura ou parcelamento.
-            </p>
-          </div>
+        <!-- linha de energia fluindo dos moinhos ao painel -->
+        <path class="energy-line" d="M158 226 Q360 258 566 240" fill="none" stroke="#1dff7a" stroke-width="4"/>
 
-          <div class="video-container">
-            <!-- Troque VIDEO_CONEXAO_PLACAS pelo código do vídeo no YouTube -->
-            <iframe
-              width="100%"
-              height="200"
-              src="https://www.youtube.com/embed/VIDEO_CONEXAO_PLACAS"
-              title="Vídeo Conexão Placas"
-              frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen>
-            </iframe>
-            <div class="video-legenda">Vídeo explicativo: Conexão Placas</div>
-          </div>
-        </article>
+        <!-- painel solar com brilho varrendo -->
+        <g>
+          <polygon points="560,232 700,200 742,238 596,262" fill="url(#panelG)" stroke="#22c8ff" stroke-width="2"/>
+          <g stroke="rgba(127,227,255,.55)" stroke-width="1.6">
+            <path d="M595 224 L631 254M632 216 L667 246M668 208 L704 238M572 242 L712 210M584 252 L726 220"/>
+          </g>
+          <g clip-path="url(#panelClip)">
+            <polygon class="panel-shine" points="520,190 575,182 545,272 490,280" fill="rgba(255,255,255,.5)"/>
+          </g>
+          <path d="M636 256v10M612 266h48" stroke="#9fd8b4" stroke-width="5" stroke-linecap="round"/>
+        </g>
 
-<!-- Solução 3: Conexão Solar -->
-<article class="card">
-  <div>
-    <div class="tag-solucao">Exclusivo Pessoa Física (CPF) • Análise de Crédito</div>
-    <h3>Conexão Solar</h3>
-    <p>
-      Modalidade exclusiva para <strong>Pessoa Física (CPF)</strong>, mediante análise de crédito e validação do consultor. Por meio de um plano contratual estruturado com prazo definido de pagamento, o cliente recebe a instalação das placas na residência e, após a quitação integral e o vencimento do prazo pactuado, o sistema passa a ser de sua propriedade — permitindo usufruir da geração ao longo da vida útil estimada em torno de 30 anos dos módulos sem novas cobranças da iGreen.
-    </p>
+        <!-- faíscas de energia -->
+        <path class="spark" d="M248 84l-9 18h7l-6 16 16-20h-8l7-14z" fill="#1dff7a"/>
+        <path class="spark s2" d="M540 108l-7 14h6l-5 13 13-16h-6l5-11z" fill="#ffd93b"/>
+        <path class="spark s3" d="M398 66l-6 12h5l-4 11 11-14h-5l4-9z" fill="#22c8ff"/>
+      </svg>
+    </figure>
   </div>
 
-  <!-- Container agrupando os vídeos um embaixo do outro -->
-  <!-- Container agrupando os vídeos um ao lado do outro -->
-<div class="videos-wrapper" style="display: flex; flex-direction: row; gap: 16px; flex-wrap: wrap;">
-  
-  <!-- Vídeo 1 -->
-  <div class="video-container" style="flex: 1; min-width: 250px;">
-    <iframe width="100%" height="358" src="https://www.youtube.com/embed/1F6wV1E3Aqg" title="Conexão Solar entenda como Funciona" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <div class="video-legenda">Apresentação Institucional iGreen Energy</div>
-  </div>
+  <!-- ===== DESTAQUE: iGREEN AQUA ===== -->
+  <section id="aqua" aria-label="iGreen Aqua">
+    <div class="aqua">
+      <div class="aqua-grid">
+        <div>
+          <span class="tag">💧 Destaque — peça uma demonstração</span>
+          <h2>iGreen <span class="hl">Aqua</span>: cuide da sua água e do seu bolso</h2>
+          <p>Um dispositivo <strong>3 em 1</strong> instalado na entrada de água do imóvel, que ajuda a proteger suas tubulações e equipamentos — e pode reduzir o desperdício na conta de água. Sem obra e <strong>sem quebra-quebra</strong>.</p>
+          <ul>
+            <li><span class="n">1</span><span>Bloqueador de ar<small>Impede que o ar da tubulação seja registrado como consumo no hidrômetro.</small></span></li>
+            <li><span class="n">2</span><span>Regulador de pressão<small>Controla a pressão excessiva que desgasta chuveiros, torneiras e encanamentos.</small></span></li>
+            <li><span class="n">3</span><span>Válvula de retenção<small>Evita o retorno da água e ajuda a proteger contra golpes de aríete.</small></span></li>
+          </ul>
+          <a class="btn btn-blue" target="_blank" rel="noopener"
+             href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Quero%20o%20iGreen%20Aqua.%20Pode%20me%20explicar%20como%20funciona%20e%20agendar%20uma%20demonstra%C3%A7%C3%A3o%3F">
+            Quero o iGreen Aqua</a>
+          <p class="note">O resultado varia conforme o imóvel e a pressão da rede — por isso eu proponho <strong>demonstração e teste medido</strong> antes de qualquer decisão. Não indicado para locais com baixa pressão de água.</p>
+        </div>
+        <div class="drop-wrap" aria-hidden="true">
+          <svg class="drop" viewBox="0 0 100 120">
+            <defs>
+              <linearGradient id="dg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#7fe3ff"/><stop offset=".55" stop-color="#22c8ff"/><stop offset="1" stop-color="#0077ff"/>
+              </linearGradient>
+            </defs>
+            <path d="M50 4C50 4 12 52 12 78a38 38 0 0 0 76 0C88 52 50 4 50 4z" fill="url(#dg)"/>
+            <ellipse cx="36" cy="74" rx="9" ry="15" fill="rgba(255,255,255,.55)" transform="rotate(-18 36 74)"/>
+            <path d="M28 92a24 24 0 0 0 44 0" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <!-- Vídeo 2 -->
-  <div class="video-container" style="flex: 1; min-width: 250px;">
-    <iframe width="100%" height="358" src="https://www.youtube.com/embed/lYddyk4Hww0?si=WJJB6ZbXZ1cylY7P" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <div class="video-legenda">Retrospectiva vale a pena sempre voltar as origens.Deus sempre esteve conosco o tempo todo!!!</div>
-  </div>
+  <!-- ===== CONEXÕES ===== -->
+  <section aria-label="Soluções iGreen">
+    <h2>As <span class="hl">conexões</span> iGreen</h2>
+    <p class="sub">Um ecossistema completo para você pagar menos nas contas do dia a dia. Toque em uma solução e fale direto comigo.</p>
+    <div class="grid">
 
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></div>
+        <h3>Conexão Green</h3>
+        <p>Energia por assinatura: desconto na conta de luz sem instalar nada e sem obra no telhado, conforme a elegibilidade da sua conta.</p>
+        <a class="go" target="_blank" rel="noopener" href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Quero%20saber%20da%20Conex%C3%A3o%20Green%20para%20minha%20conta%20de%20luz.">Analisar minha conta <span class="arr">→</span></a>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
+        <h3>Conexão Livre</h3>
+        <p>Mercado livre de energia para empresas: negocie a energia do seu negócio com condições sob medida para o seu consumo.</p>
+        <a class="go" target="_blank" rel="noopener" href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Tenho%20uma%20empresa%20e%20quero%20saber%20da%20Conex%C3%A3o%20Livre%20%28mercado%20livre%20de%20energia%29.">Falar da minha empresa <span class="arr">→</span></a>
+      </article>
+
+      <article class="card">
+        <div class="ico shine"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="1"/><path d="M3 9h18M3 13h18M9 5v12M15 5v12M12 17v4M8 21h8"/></svg></div>
+        <h3>Conexão Placas</h3>
+        <p>Sistema solar fotovoltaico próprio, instalado no seu imóvel, para você gerar a sua própria energia.</p>
+        <a class="go" target="_blank" rel="noopener" href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Quero%20um%20or%C3%A7amento%20de%20placas%20solares%20para%20meu%20im%C3%B3vel.">Pedir orçamento <span class="arr">→</span></a>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></div>
+        <h3>Conexão Solar</h3>
+        <p>Placas solares na sua casa com plano estruturado para pessoa física, mediante análise. Ao final do plano, o sistema é seu.</p>
+        <a class="go" target="_blank" rel="noopener" href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Quero%20entender%20a%20Conex%C3%A3o%20Solar%20para%20minha%20casa.">Entender como funciona <span class="arr">→</span></a>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+        <h3>iGreen Telecom</h3>
+        <p>Telefonia móvel com cobertura 3G/4G/5G, dados que acumulam e sem fidelidade. Veja os planos e contrate online.</p>
+        <a class="go" target="_blank" rel="noopener" href="https://telecom.igreenenergy.com.br/?id=72ec6fb9-e298-4b36-8b81-1e3e23ca0d85">Ver planos de celular <span class="arr">→</span></a>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>iGreen Seguros</h3>
+        <p>Seguro para carro e moto com a BP Seguradora: proteção e assistência com condições alinhadas ao seu perfil.</p>
+        <a class="go" target="_blank" rel="noopener" href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Quero%20uma%20cota%C3%A7%C3%A3o%20do%20iGreen%20Seguros%20para%20meu%20ve%C3%ADculo.">Cotar meu veículo <span class="arr">→</span></a>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 16l1.5-6A2 2 0 0 1 8.4 8.5h7.2a2 2 0 0 1 1.9 1.5L19 16M5 16h14M5 16v3M19 16v3M7.5 13h.01M16.5 13h.01"/></svg></div>
+        <h3>iGreen Mob</h3>
+        <p>Estações de recarga para veículos elétricos e híbridos em condomínios, comércios e espaços parceiros.</p>
+        <div class="mob-scene" role="img" aria-label="Ilustração animada de carro esportivo elétrico chegando a um eletroposto para recarregar">
+          <svg viewBox="0 0 340 104" aria-hidden="true">
+            <defs>
+              <linearGradient id="carG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#8dffb8"/><stop offset=".45" stop-color="#1dff7a"/><stop offset="1" stop-color="#00a344"/>
+              </linearGradient>
+              <linearGradient id="glassG" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#3d5a73"/><stop offset="1" stop-color="#0a141f"/>
+              </linearGradient>
+            </defs>
+
+            <!-- eletroposto -->
+            <circle class="charge-ring" cx="309" cy="46" r="17" fill="none" stroke="#1dff7a" stroke-width="2.5"/>
+            <rect x="296" y="24" width="26" height="62" rx="7" fill="#0e2a1a" stroke="#1dff7a" stroke-width="2"/>
+            <rect x="301" y="30" width="16" height="11" rx="2.5" fill="#123d26"/>
+            <path class="charge-bolt" d="M311 46l-7 13h5l-4 11 10-14h-5.5l4.5-10z" fill="#1dff7a"/>
+            <path d="M296 62q-12 4-13 16" fill="none" stroke="#1dff7a" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="283" cy="79" r="3.5" fill="#1dff7a"/>
+
+            <!-- rua -->
+            <rect x="0" y="88" width="340" height="16" fill="#06110a"/>
+            <path class="road-dash" d="M0 96h340" stroke="rgba(29,255,122,.5)" stroke-width="3"/>
+
+            <!-- carro esportivo elétrico (desenho genérico, sem marca) -->
+            <g class="car-move">
+              <ellipse cx="92" cy="90" rx="86" ry="6" fill="rgba(29,255,122,.28)"/>
+              <polygon points="172,64 214,56 214,78 172,74" fill="rgba(255,244,170,.20)"/>
+              <!-- aerofólio -->
+              <path d="M8 44 L42 38 L45 45 L14 52 Z" fill="#14060a"/>
+              <path d="M26 50 L34 60 L27 62 L20 52 Z" fill="#14060a"/>
+              <!-- carroceria baixa e afilada -->
+              <path d="M6 72 C8 62 18 57 38 54 C56 51 66 50 78 42 C92 32 110 29 126 34 C142 39 152 48 164 55 C174 60 179 64 178 71 C177 77 172 79 164 79 L150 79 A17 17 0 0 0 116 79 L60 79 A17 17 0 0 0 26 79 L13 79 C8 79 5 77 6 72 Z" fill="url(#carG)"/>
+              <!-- teto / vidros -->
+              <path d="M76 50 C88 39 104 35 118 38 C130 41 139 46 146 52 L104 52 C94 52 84 51 76 50 Z" fill="url(#glassG)"/>
+              <path d="M104 38 L102 52" stroke="#14060a" stroke-width="3"/>
+              <!-- entrada de ar lateral e vinco -->
+              <path d="M66 58 q16-3 24 2 q-8 8-22 7 q-5-4-2-9z" fill="#04331a"/>
+              <path d="M40 66 Q96 58 158 66" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M28 76 L162 76" stroke="#04140a" stroke-width="3" stroke-linecap="round"/>
+              <!-- farol e lanterna -->
+              <path d="M156 58 q14 2 19 8 q-11 2-20-2z" fill="#fff6c9"/>
+              <path d="M8 63 q10-3 18-2 l-1 5 q-9 1-16 1z" fill="#ffd7d7"/>
+              <!-- rodas -->
+              <g>
+                <circle cx="43" cy="79" r="15" fill="#0b0b0d" stroke="#2c2c30" stroke-width="2"/>
+                <g class="wheel" stroke="#d7dde3" stroke-width="3" stroke-linecap="round">
+                  <path d="M43 67v24M31 79h24M35 71l16 16M51 71L35 87"/>
+                </g>
+                <circle cx="43" cy="79" r="4" fill="#1dff7a"/>
+              </g>
+              <g>
+                <circle cx="133" cy="79" r="15" fill="#0b0b0d" stroke="#2c2c30" stroke-width="2"/>
+                <g class="wheel" stroke="#d7dde3" stroke-width="3" stroke-linecap="round">
+                  <path d="M133 67v24M121 79h24M125 71l16 16M141 71l-16 16"/>
+                </g>
+                <circle cx="133" cy="79" r="4" fill="#1dff7a"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <a class="go" target="_blank" rel="noopener" href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Quero%20saber%20do%20iGreen%20Mob%20%28recarga%20para%20ve%C3%ADculo%20el%C3%A9trico%29.">Quero saber mais <span class="arr">→</span></a>
+      </article>
+
+      <article class="card blue">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3c0 0-6 7-6 11a6 6 0 0 0 12 0c0-4-6-11-6-11z"/></svg></div>
+        <h3>iGreen Aqua</h3>
+        <p>Dispositivo 3 em 1 na entrada de água: bloqueador de ar, regulador de pressão e válvula de retenção. Sem quebra-quebra.</p>
+        <a class="go" href="#aqua">Ver o destaque <span class="arr">↑</span></a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== VÍDEOS E LINKS ===== -->
+  <section aria-label="Vídeos e links úteis">
+    <h2>Veja <span class="hl">antes de decidir</span></h2>
+    <p class="sub">Vídeos oficiais e a cobertura da Conexão Green na sua cidade — abrem em outra janela, sem pesar nesta página.</p>
+    <div class="links">
+      <a class="link-btn" target="_blank" rel="noopener" href="https://youtu.be/88q9CjmxCOc">
+        <span class="play">▶</span><span>Vídeo institucional iGreen<small>Conheça a empresa e o ecossistema</small></span><span class="ext">↗</span></a>
+      <a class="link-btn" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=52C488K_7iI">
+        <span class="play">▶</span><span>Lançamento iGreen Seguros<small>Com Gusttavo Lima</small></span><span class="ext">↗</span></a>
+      <a class="link-btn" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=kA6-ebavdtE">
+        <span class="play">▶</span><span>iGreen Mob na TV Band<small>Reportagem sobre os eletropostos</small></span><span class="ext">↗</span></a>
+      <a class="link-btn" target="_blank" rel="noopener" href="https://rankings.igreenenergy.com.br/mapa-cidades">
+        <span class="play">◎</span><span>Mapa de cidades atendidas<small>Confira a cobertura da Conexão Green</small></span><span class="ext">↗</span></a>
+    </div>
+  </section>
+
+  <!-- ===== EQUIPE / LICENCIADO ===== -->
+  <section aria-label="Faça parte da equipe">
+    <div class="equipe">
+      <h2>Quer fazer parte da <span class="hl">minha equipe?</span></h2>
+      <p class="sub" style="margin-bottom:0">Como licenciado iGreen, você apresenta essas soluções para clientes e constrói uma renda recorrente com o seu trabalho — com meu acompanhamento de perto, do primeiro passo em diante.</p>
+      <ul>
+        <li>Trabalhe de onde estiver, no seu ritmo</li>
+        <li>Produtos que todo mundo já paga todo mês: luz, água, celular…</li>
+        <li>Treinamento e suporte direto comigo</li>
+        <li>Sem promessa milagrosa: resultado vem de trabalho e constância</li>
+      </ul>
+      <a class="btn btn-wa" target="_blank" rel="noopener"
+         href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Quero%20fazer%20parte%20da%20sua%20equipe%20de%20licenciados%20iGreen.%20Como%20funciona%3F">
+        Quero ser licenciado</a>
+    </div>
+  </section>
+
+  <!-- ===== COMO FUNCIONA ===== -->
+  <section aria-label="Como funciona">
+    <h2>Simples, em <span class="hl">3 passos</span></h2>
+    <p class="sub">Sem formulário, sem espera. Você fala comigo e eu cuido do resto.</p>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><div><h3>Chame no WhatsApp</h3><p>Toque em qualquer botão desta página — a mensagem já vai pronta.</p></div></div>
+      <div class="step"><span class="n">2</span><div><h3>Análise gratuita</h3><p>Eu estudo sua conta ou sua necessidade e mostro as opções reais para o seu caso.</p></div></div>
+      <div class="step"><span class="n">3</span><div><h3>Você decide</h3><p>Sem compromisso: só contrata se fizer sentido para você.</p></div></div>
+    </div>
+
+    <div class="social">
+      <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.instagram.com/igreen.multisolutions/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+        Instagram @igreen.multisolutions</a>
+      <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.youtube.com/@igreen.multisolutions">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.85-.5-5.7a2.9 2.9 0 0 0-2.05-2.05C18.6 3.75 12 3.75 12 3.75s-6.6 0-8.45.5A2.9 2.9 0 0 0 1.5 6.3C1 8.15 1 12 1 12s0 3.85.5 5.7a2.9 2.9 0 0 0 2.05 2.05c1.85.5 8.45.5 8.45.5s6.6 0 8.45-.5a2.9 2.9 0 0 0 2.05-2.05C23 15.85 23 12 23 12zM9.75 15.5v-7L15.5 12l-5.75 3.5z"/></svg>
+        YouTube @igreen.multisolutions</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="fine">
+      <p><strong style="color:var(--text)">Reginaldo Barbiero</strong> — consultor iGreen Energy · Paulínia/SP · WhatsApp (19) 99151-8437</p>
+      <p>Condições, elegibilidade e resultados variam conforme o perfil, a região e as regras de cada produto. Nenhuma economia ou ganho é garantido: a análise do seu caso é feita antes de qualquer contratação.</p>
+    </div>
+  </footer>
 </div>
 
-    </section>
-
-        <!-- Solução 4: iGreen Mob -->
-        <article class="card">
-          <div>
-            <div class="tag-solucao">Mobilidade Elétrica</div>
-            <h3>iGreen Mob</h3>
-            <p>
-              Implantação, tecnologia e gestão de estações de recarga para veículos elétricos e híbridos em condomínios, comércios e espaços parceiros, estruturando a infraestrutura de recarga com praticidade e modernidade.
-            </p>
-          </div>
-          <div class="video-container">
-            <!-- Troque VIDEO_IGREEN_MOB pelo código do vídeo no YouTube -->
-            <iframe
-              width="100%"
-              height="200"
-              src="https://www.youtube.com/embed/VIDEO_IGREEN_MOB"
-              title="Vídeo iGreen Mob"
-              frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen>
-            </iframe>
-            <div class="video-legenda">Vídeo explicativo: iGreen Mob</div>
-          </div>
-        </article>
-
-        <!-- Solução 5: Conexão Telecom -->
-        <article class="card">
-          <div>
-            <div class="tag-solucao">Nacional e Internacional • Dados Acumulativos • Sem Fidelidade</div>
-            <h3>Conexão Telecom</h3>
-            <p>
-              Conectividade móvel com cobertura nacional e atuação internacional — incluindo operação nos <strong>Estados Unidos</strong> —, franquia de dados acumulativa (gigabytes que acumulam conforme as regras do plano) e <strong>sem fidelidade</strong> contratual, oferecendo liberdade e continuidade de uso.
-            </p>
-          </div>
-          <div class="video-container">
-            <!-- Troque VIDEO_CONEXAO_TELECOM pelo código do vídeo no YouTube -->
-            <iframe
-              width="100%"
-              height="200"
-              src="https://www.youtube.com/embed/VIDEO_CONEXAO_TELECOM"
-              title="Vídeo Conexão Telecom"
-              frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen>
-            </iframe>
-            <div class="video-legenda">Vídeo explicativo: Conexão Telecom</div>
-          </div>
-        </article>
-
-        <!-- Solução 6: Seguros BP Seguradora -->
-        <article class="card">
-          <div>
-            <div class="tag-solucao">Automóveis e Motos • BP Seguradora</div>
-            <h3>Seguros (Automóveis e Motos)</h3>
-            <p>
-              Soluções de seguro exclusivamente para <strong>automóveis e motos</strong> em parceria com a BP Seguradora, oferecendo proteção veicular estruturada, assistência e condições alinhadas ao perfil do veículo.
-            </p>
-          </div>
-          <div class="video-container">
-            <!-- Troque VIDEO_SEGUROS pelo código do vídeo no YouTube -->
-            <iframe
-              width="100%"
-              height="200"
-              src="https://www.youtube.com/embed/VIDEO_SEGUROS"
-              title="Vídeo Seguros Automóveis e Motos"
-              frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen>
-            </iframe>
-            <div class="video-legenda">Vídeo explicativo: Seguros (Automóveis e Motos)</div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 5. SIMULADOR DE ECONOMIA -->
-    <section class="bloco">
-      <h2>Simulador Estimado de Economia na Conta de Luz</h2>
-      <p>Informe o valor médio mensal da sua fatura de energia (em R$) para visualizar uma estimativa inicial sujeita à análise de elegibilidade:</p>
-      <div class="simulador-box">
-        <input type="number" id="valorConta" placeholder="Ex.: 650" min="1" />
-        <button type="button" onclick="calcularEconomia()">Simular Economia</button>
-      </div>
-      <div id="resultadoSimulacao" class="resultado" style="display: none;"></div>
-    </section>
-
-    <!-- 6. DEPOIMENTOS E CASES DE SUCESSO -->
-    <section class="bloco">
-      <h2>Depoimentos e Cases de Sucesso</h2>
-      <p>Relatos e exemplos práticos de clientes atendidos dentro das regras de cada solução:</p>
-      <div class="grid-solucoes" style="margin-top: 16px;">
-        <article class="card">
-          <div>
-            <div class="tag-solucao">Conexão Green</div>
-            <h3>Fatura Elegível e Redução Mensal</h3>
-            <p>"Após a análise da conta com o consultor e confirmação da elegibilidade, passamos a ter redução mensal na fatura sem obras no imóvel."</p>
-          </div>
-        </article>
-        <article class="card">
-          <div>
-            <div class="tag-solucao">Conexão Solar (CPF)</div>
-            <h3>Plano Residencial Estruturado</h3>
-            <p>"Com a aprovação de crédito na modalidade Pessoa Física, o plano definiu o prazo de pagamento para que o sistema fique quitado e sob nossa titularidade após o período acordado."</p>
-          </div>
-        </article>
-        <article class="card">
-          <div>
-            <div class="tag-solucao">Telecom e Mobilidade</div>
-            <h3>Conectividade e Infraestrutura</h3>
-            <p>"Adoção de soluções práticas de conectividade sem fidelidade e planejamento de recarga elétrica para acompanhar a evolução do dia a dia."</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 7. ENCERRAMENTO E CANAIS DE ATENDIMENTO -->
-    <section class="bloco cta-final">
-      <h2>Quer Avaliar as Soluções iGreen com Análise do Consultor?</h2>
-      <p style="max-width: 720px; margin: 0 auto 10px;">
-        Atendimento em <strong>todo o Brasil</strong> para verificar a elegibilidade da sua conta, realizar análise de crédito quando aplicável e receber orientação completa sobre cada solução.
-      </p>
-      <div class="canais-acoes">
-        <a class="btn-whats" href="https://wa.me/5519991518437?text=Ol%C3%A1%20Reginaldo%2C%20vi%20a%20apresenta%C3%A7%C3%A3o%20da%20iGreen%20Energy%20e%20gostaria%20de%20fazer%20uma%20an%C3%A1lise." target="_blank" rel="noopener noreferrer">
-          Falar no WhatsApp
-        </a>
-        <a class="btn-insta" href="https://instagram.com/igreenmultisolutions" target="_blank" rel="noopener noreferrer">
-          Instagram: @igreenmultisolutions
-        </a>
-      </div>
-    </section>
-
-    <footer>
-      <p><strong>Reginaldo Barbiero</strong> — Representante Licenciado iGreen Energy • Atendimento em Todo o Brasil</p>
-      <p>
-        WhatsApp / Contato Direto: <a href="https://wa.me/5519991518437" target="_blank" rel="noopener noreferrer">+55 (19) 99151-8437</a> •
-        Instagram: <a href="https://instagram.com/igreenmultisolutions" target="_blank" rel="noopener noreferrer">@igreenmultisolutions</a> •
-        E-mail: <a href="mailto:igreen.multisolutions@gmail.com">igreen.multisolutions@gmail.com</a>
-      </p>
-    </footer>
-
-  </div>
-
-  <script>
-    function calcularEconomia() {
-      const input = document.getElementById("valorConta");
-      const saida = document.getElementById("resultadoSimulacao");
-      const valor = parseFloat(input.value);
-
-      if (isNaN(valor) || valor <= 0) {
-        saida.style.display = "block";
-        saida.textContent = "Digite um valor válido maior que zero para simular.";
-        return;
-      }
-
-      const economiaMensal = valor * 0.15;
-      const economiaAnual = economiaMensal * 12;
-
-      saida.style.display = "block";
-      saida.innerHTML =
-        "Estimativa inicial ilustrativa (15%): cerca de <strong>R$ " +
-        economiaMensal.toFixed(2).replace(".", ",") +
-        "/mês</strong> (aprox. <strong>R$ " +
-        economiaAnual.toFixed(2).replace(".", ",") +
-        "/ano</strong>), sujeita à análise de elegibilidade da unidade consumidora e condições vigentes.";
-    }
-  </script>
+<a class="wa-float" target="_blank" rel="noopener" aria-label="Falar com o Regis no WhatsApp"
+   href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Vim%20pelo%20seu%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es.">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>
+  Falar com o Regis
+</a>
 </body>
 </html>
-
