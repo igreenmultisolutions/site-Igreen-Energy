@@ -192,6 +192,21 @@
     .aqua{padding:38px 36px}
     .equipe{padding:38px 36px}
   }
+
+.proof{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:26px;padding:26px 22px}
+.proof blockquote{color:var(--muted);font-style:italic;margin:14px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:10px}
+details summary{font-weight:800;cursor:pointer;min-height:32px}
+details p{color:var(--muted);margin-top:8px}
+#assistente-btn{position:fixed;left:16px;z-index:51;bottom:calc(max(env(safe-area-inset-bottom,0px),0px) + 16px);min-height:58px;padding:14px 18px;border-radius:999px;border:2px solid var(--green);background:#0a120d;color:var(--text);font-weight:850;cursor:pointer}
+#assistente{position:fixed;left:16px;right:16px;max-width:380px;z-index:52;bottom:86px;background:#0e1a12;border:1px solid var(--line);border-radius:20px;padding:16px;display:none;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+#assistente.open{display:block}
+#assistente h3{margin-bottom:6px}#assistente .msgs{max-height:240px;overflow:auto;display:grid;gap:8px;margin:10px 0}
+#assistente .m{background:rgba(255,255,255,.06);border-radius:12px;padding:9px 11px;font-size:.92rem;color:var(--muted)}
+#assistente .m.me{background:var(--green-soft);color:var(--text);text-align:right}
+#assistente form{display:flex;gap:8px}#assistente input{flex:1;min-height:46px;border-radius:999px;border:1px solid var(--line);background:#050807;color:var(--text);padding:0 14px}
+#assistente button[type=submit]{border:0;border-radius:999px;background:var(--green);color:#04140a;font-weight:850;padding:0 16px;cursor:pointer}
+.quick{display:flex;flex-wrap:wrap;gap:6px}.quick button{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;padding:7px 10px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -208,7 +223,7 @@
   <div class="hero">
     <p class="ola">Olá, eu sou o Regis 👋</p>
     <h1>Reginaldo Barbiero,<br>seu consultor <span class="hl">iGreen Energy</span></h1>
-    <p class="lead">Ajudo famílias e empresas a <strong>reduzir custos</strong> com energia, água, telefonia, seguros e mobilidade elétrica — com <strong>atendimento direto comigo</strong>, sem robô e sem compromisso. Me chama no WhatsApp que eu analiso o seu caso.</p>
+    <p class="lead">Ajudo famílias e empresas a <strong>reduzir custos</strong> com energia, água, telefonia, seguros e mobilidade elétrica — com <strong>atendimento direto comigo</strong>, atendimento humanizado, sem compromisso. Me chama no WhatsApp que eu analiso o seu caso.</p>
     <div class="ctas">
       <a class="btn btn-wa" target="_blank" rel="noopener"
          href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Quero%20economizar.%20Pode%20analisar%20minha%20conta%20e%20me%20mostrar%20as%20op%C3%A7%C3%B5es%20da%20iGreen%3F">
@@ -220,7 +235,7 @@
     </div>
     <div class="chips">
       <span class="chip">✓ Análise sem compromisso</span>
-      <span class="chip">✓ Atendimento pessoal</span>
+      <span class="chip">✓ Atendimento humanizado</span>
       <span class="chip">✓ Para casa e empresa</span>
     </div>
 
@@ -332,7 +347,7 @@
           <a class="btn btn-blue" target="_blank" rel="noopener"
              href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Quero%20o%20iGreen%20Aqua.%20Pode%20me%20explicar%20como%20funciona%20e%20agendar%20uma%20demonstra%C3%A7%C3%A3o%3F">
             Quero o iGreen Aqua</a>
-          <p class="note">O resultado varia conforme o imóvel e a pressão da rede — por isso eu proponho <strong>demonstração e teste medido</strong> antes de qualquer decisão. Não indicado para locais com baixa pressão de água.</p>
+          <p class="note">O resultado varia conforme o imóvel e a pressão da rede — por isso eu proponho <strong>demonstração e teste medido</strong> antes de qualquer decisão. Não indicado para baixa pressão. <strong>Importante:</strong> se sua conta já está no consumo mínimo, o Aqua não reduz o valor da fatura — nesse caso ele só protege os encanamentos. Por isso conferimos sua conta de água antes. Garantia de 1 ano, durabilidade estimada de até 5 anos.</p>
         </div>
         <div class="drop-wrap" aria-hidden="true">
           <svg class="drop" viewBox="0 0 100 120">
@@ -359,7 +374,7 @@
       <article class="card">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></div>
         <h3>Conexão Green</h3>
-        <p>Energia por assinatura: desconto na conta de luz sem instalar nada e sem obra no telhado, conforme a elegibilidade da sua conta.</p>
+        <p>Energia por assinatura, sem placa e sem quebra-quebra: desconto que <strong>inicia em 8% e pode passar de 14%, conforme o seu estado</strong>. Lei Federal 14.300/2022, sem fidelidade. E ainda iGreen Club com mais de 30 mil estabelecimentos (farmácias, cinemas, pizzarias, restaurantes e lojas). Pré-análise só com sua conta de luz, sem custo.</p>
         <a class="go" target="_blank" rel="noopener" href="https://wa.me/5519991518437?text=Ol%C3%A1%20Regis!%20Quero%20saber%20da%20Conex%C3%A3o%20Green%20para%20minha%20conta%20de%20luz.">Analisar minha conta <span class="arr">→</span></a>
       </article>
 
@@ -475,6 +490,34 @@
     </div>
   </section>
 
+
+  <section aria-label="Prova real">
+    <h2>Prova <span class="hl">real</span>, sem mágica</h2>
+    <p class="sub">História de cliente de verdade e meus vídeos curtos no Instagram.</p>
+    <div class="proof">
+      <h3>📱 Telecom: a cliente que saiu feliz</h3>
+      <p style="color:var(--muted)">A Neia estava com os dados móveis girando — vídeos e WhatsApp não carregavam, mesmo aparecendo 5G. Eu orientei ela a ligar no suporte ao cliente <strong style="color:var(--text)">0800 183 0080</strong>, fizeram a configuração no celular dela e resolveu rapidinho.</p>
+      <blockquote>“Não basta vender qualquer produto. Tem que vender produto bom — e estar perto do cliente no pré, no meio e no pós-venda.”</blockquote>
+      <p style="color:var(--muted)">Giga que acumula, linhas novas e portabilidade. Atendimento humanizado.</p>
+    </div>
+    <div class="links" style="margin-top:14px">
+      <a class="link-btn" target="_blank" rel="noopener" href="https://www.instagram.com/reel/Dg9luAEut_Z/"><span class="play">▶</span><span>Reel Telecom — cliente feliz<small>História real da Neia</small></span><span class="ext">↗</span></a>
+      <a class="link-btn" target="_blank" rel="noopener" href="https://www.instagram.com/reel/Dg8tPfWOs5k/"><span class="play">▶</span><span>Reel Conexão Green<small>Desconto na conta de luz</small></span><span class="ext">↗</span></a>
+      <a class="link-btn" target="_blank" rel="noopener" href="https://www.instagram.com/reel/Dg6Z3v_z5Sn/"><span class="play">▶</span><span>Reel iGreen Aqua 1<small>Como funciona o 3 em 1</small></span><span class="ext">↗</span></a>
+      <a class="link-btn" target="_blank" rel="noopener" href="https://www.instagram.com/reel/Dg7H78Tpho-/"><span class="play">▶</span><span>Reel iGreen Aqua 2<small>O diferencial no teste</small></span><span class="ext">↗</span></a>
+    </div>
+  </section>
+
+  <section aria-label="Perguntas frequentes">
+    <h2>Perguntas <span class="hl">frequentes</span></h2>
+    <p class="sub">Resposta honesta, antes de você decidir qualquer coisa.</p>
+    <details><summary>Preciso mandar documento para a pré-análise da conta de luz?</summary><p>Não. Para a pré-análise da Conexão Green, só a <strong>conta de luz</strong>, sem custo e sem compromisso. Documento só depois, se você decidir seguir — e direto comigo no WhatsApp.</p></details>
+    <details><summary>Qual é o desconto da Conexão Green?</summary><p>O desconto <strong>inicia em 8% e pode passar de 14%, conforme o seu estado</strong> e a regra da concessionária. Sem placa, sem quebra-quebra, sem fidelidade e sem multa. Amparado pela Lei Federal 14.300/2022.</p></details>
+    <details><summary>O iGreen Aqua economiza quanto?</summary><p>Não prometo porcentagem. O certo é medir: demonstração, foto do hidrômetro e acompanhamento. <strong>Atenção ao mínimo:</strong> conta comercial pode ter mínimo (ex.: 10 m³) — abaixo do mínimo você paga o mesmo e o Aqua não reduz a fatura, só protege os encanamentos. Conferimos sua conta de água antes de oferecer.</p></details>
+    <details><summary>Onde instala o Aqua?</summary><p>Logo após o hidrômetro, quando acessível — nunca no lacre. Se o hidrômetro fica em caixinha trancada, num ponto interno depois dele, antes de ramificar. Conexões 1/2" e 3/4", sem quebra-quebra na maioria dos casos.</p></details>
+    <details><summary>Como falo com você?</summary><p>Me chama no WhatsApp <strong>(19) 99151-8437</strong>. Atendimento humanizado: pode ser que eu não responda na hora, mas assim que visualizar, respondo.</p></details>
+  </section>
+
   <!-- ===== VÍDEOS E LINKS ===== -->
   <section aria-label="Vídeos e links úteis">
     <h2>Veja <span class="hl">antes de decidir</span></h2>
@@ -541,5 +584,38 @@
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>
   Falar com o Regis
 </a>
+
+<button id="assistente-btn" aria-expanded="false">💬 Assistente do Regis</button>
+<div id="assistente" role="dialog" aria-label="Assistente do Regis">
+  <h3>Assistente do Regis 💚</h3>
+  <p style="color:var(--muted);font-size:.9rem">Tiro dúvidas comuns aqui. Para análise do seu caso, te levo pro WhatsApp do Regis — atendimento humanizado.</p>
+  <div class="msgs" id="amsgs"><div class="m">Oi! Pergunte sobre conta de luz, Aqua, celular, seguro, eletroposto ou equipe.</div></div>
+  <div class="quick">
+    <button data-q="conta de luz">Conta de luz</button><button data-q="aqua">Aqua</button><button data-q="celular">Celular</button><button data-q="seguro">Seguro</button><button data-q="equipe">Equipe</button>
+  </div>
+  <form id="aform"><input id="ainput" placeholder="Digite sua dúvida..." autocomplete="off"><button type="submit">Enviar</button></form>
+</div>
+<script>
+(function(){
+var btn=document.getElementById('assistente-btn'),box=document.getElementById('assistente'),msgs=document.getElementById('amsgs');
+btn.onclick=function(){box.classList.toggle('open');btn.setAttribute('aria-expanded',box.classList.contains('open'))};
+function add(t,me){var d=document.createElement('div');d.className='m'+(me?' me':'');d.innerHTML=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight}
+var wa='https://wa.me/5519991518437?text=';
+function link(txt,msg){return '<br><a style="color:var(--green);font-weight:800" target="_blank" rel="noopener" href="'+wa+encodeURIComponent(msg)+'">'+txt+' →</a>'}
+function answer(q){
+ q=q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+ if(/luz|energia|green|desconto|conta/.test(q))return 'Conexão Green: sem placa e sem quebra-quebra. Desconto inicia em 8% e pode passar de 14%, conforme seu estado. Pré-análise só com a conta de luz, sem custo e sem documento.'+link('Me chama no WhatsApp','Olá Regis! Quero pré-análise da minha conta de luz.');
+ if(/aqua|agua|hidrometro/.test(q))return 'iGreen Aqua é 3 em 1 (bloqueador de ar, regulador de pressão e válvula de retenção). Não prometo porcentagem: medimos. Se sua conta está no mínimo, não reduz a fatura — conferimos antes.'+link('Falar do Aqua','Olá Regis! Quero saber do iGreen Aqua.');
+ if(/celular|telecom|chip|internet|giga/.test(q))return 'Telecom com giga que acumula, linhas novas e portabilidade. Suporte ao cliente 0800 183 0080.'+link('Falar de Telecom','Olá Regis! Quero saber da Telecom.');
+ if(/seguro|carro|moto/.test(q))return 'Seguro para carro e moto, cotação conforme seu perfil, sem compromisso.'+link('Cotar seguro','Olá Regis! Quero cotação de seguro.');
+ if(/eletroposto|mob|eletrico|recarga/.test(q))return 'iGreen Mob: recarga para veículos elétricos em comércios, condomínios e parceiros.'+link('Saber do Mob','Olá Regis! Quero saber do iGreen Mob.');
+ if(/equipe|licenciado|trabalhar|renda/.test(q))return 'Como licenciado você apresenta as soluções e constrói renda recorrente com trabalho e constância, com acompanhamento do Regis. Sem promessa milagrosa.'+link('Quero ser licenciado','Olá Regis! Quero fazer parte da sua equipe iGreen.');
+ if(/placa|solar/.test(q))return 'Temos placas/solar próprio e Conexão Solar, mediante análise do imóvel e do consumo.'+link('Falar de solar','Olá Regis! Quero saber de placas solares.');
+ return 'Boa pergunta! Essa o Regis responde pessoalmente, com atendimento humanizado.'+link('Me chama no WhatsApp','Olá Regis! Vim pelo site e tenho uma dúvida.');
+}
+document.getElementById('aform').onsubmit=function(e){e.preventDefault();var i=document.getElementById('ainput');if(!i.value.trim())return;add(i.value.replace(/</g,'&lt;'),true);add(answer(i.value));i.value=''};
+document.querySelectorAll('.quick button').forEach(function(b){b.onclick=function(){add(b.textContent,true);add(answer(b.dataset.q))}});
+})();
+</script>
 </body>
 </html>
